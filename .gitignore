@@ -3,3 +3,6 @@
 *.xlsx
 *.xls
 *.csv
+
+# Lokale dokumenter (presentasjoner, infoskriv) skal ikke i det offentlige repoet
+dokumenter/
